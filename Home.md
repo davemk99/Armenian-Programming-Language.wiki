@@ -21,6 +21,7 @@ You can't create variable with same name but different types.
 For outputting result in Console, you need to write like this.
 
 `Տող ա="Բարև աշխարհ։";
+<br/>
 Տպել ա;
 `
 
@@ -58,3 +59,4 @@ Example
 գ=ա+բ;
 Տպել գ;
 Սպասել;`
+
